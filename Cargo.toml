@@ -5,6 +5,7 @@ members = [
     "crates/cpex-text-prefixer",
     "crates/cpex-tool-namespace",
     "crates/cpex-secrets-detection",
+    "crates/cpex-sql-sanitizer",
 ]
 
 [workspace.package]
